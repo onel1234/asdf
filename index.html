@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Be My Valentine</title>
+  <link rel="stylesheet" href="css/valentine.css" />
+</head>
+
+<body>
+  <div class="container">
+    <div id="valentineQuestion"><b>Will you be my valentine?</b></div>
+    <div class="buttons">
+      <button class="answerButton" onclick="location.href='thankyou.html'">Yes</button>
+      <button class="answerButton" id="noButton">No</button>
+    </div>
+    <br />
+    <img src="cat.gif" alt="cat asking question" class="responsive" />
+  </div>
+
+  <div id="footer" class="footer">
+    made with ❤️ by Rehan
+  </div>
+
+  <script>
+    const noButton = document.getElementById("noButton");
+    const yesButton = document.querySelector('button[onclick*="thankyou.html"]');
+
+    const messages = [
+      "Are you sure?",
+      "Really sure?",
+      "Think again!",
+      "Last chance!",
+      "Surely not?",
+      "You might regret this!",
+      "Give it another thought!",
+      "Are you absolutely certain?",
+      "This could be a mistake!",
+      "Have a heart!",
+      "Don't be so cold!",
+      "Change of heart?",
+      "Wouldn't you reconsider?",
+      "Is that your final answer?",
+      "You're breaking my heart ;(",
+    ];
+
+    let messageIndex = 0;
+
+    noButton.addEventListener("click", function () {
+      const currentFontSize = parseInt(
+        window.getComputedStyle(yesButton).fontSize
+      );
+      yesButton.style.fontSize = currentFontSize + 50 + "px"; // Increase font size significantly
+
+      // Change the text of the "No" button
+      noButton.innerText = messages[messageIndex];
+      messageIndex = (messageIndex + 1) % messages.length;
+    });
+  </script>
+</body>
+
+</html>

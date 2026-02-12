@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Activities</title>
+  <link rel="stylesheet" href="css/activities.css" />
+</head>
+
+<body>
+  <div id="activityquestion"><b>What are we doing after?</b></div>
+  <div class="activities-selection">
+    <div class="activity-item">
+      <img src="activities/excel_park.jpg" alt="excel park" />
+      <label><input type="checkbox" name="activities" value="excel park" />Excel Park</label>
+    </div>
+    <div class="activity-item">
+      <img src="activities/arcade_colombo.jpeg" alt="arcade" />
+      <label><input type="checkbox" name="activities" value="arcade" />arcade Colmbo</label>
+    </div>
+    <div class="activity-item">
+      <img src="activities/cinema.jpeg" alt="cinema" />
+      <label><input type="checkbox" name="activities" value="cinema" />cinema</label>
+    </div>
+    <div class="activity-item">
+      <img src="activities/ogf.jpg" alt="ceramics" />
+      <label><input type="checkbox" name="activities" value="ceramics" />One Galle Face</label>
+    </div>
+    <div class="activity-item">
+      <img src="activities/port_city.jpeg" alt="kunsthalle" />
+      <label><input type="checkbox" name="activities" value="kunsthalle" />Port City</label>
+    </div>
+    <div class="activity-item">
+      <img src="activities/viharamahdevi_park.jpeg" alt="park.jpeg" />
+      <label><input type="checkbox" name="activities" value="park.jpeg" />Viharamahdevi Park</label>
+    </div>
+  </div>
+  <button class="button" onclick="handleActivitiesSubmit()">
+    Last page
+  </button>
+  <div id="footer" class="footer">
+    made with ❤️ by wathila
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>

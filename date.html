@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Date</title>
+  <link rel="stylesheet" href="css/date.css" />
+</head>
+
+<body>
+  <h1 title="choose a date">Are you free on ...</h1>
+  <form class="form-group" onsubmit="event.preventDefault(); handleDateSubmit();">
+    <label>Which day: (select a date)</label>
+    <div>
+      <input type="date" id="date-input" required />
+      <button class="button" type="submit">Submit</button>
+    </div>
+  </form>
+  <div id="footer" class="footer">
+    made with ❤️ by Rehan
+  </div>
+  <script src="js/script.js"></script>
+</body>
+
+</html>
